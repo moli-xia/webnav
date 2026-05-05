@@ -1,0 +1,8 @@
+data/nav.sqlite
+data/nav.sqlite-shm
+data/nav.sqlite-wal
+storage/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store

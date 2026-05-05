@@ -1,0 +1,41 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Apple-style squircle background -->
+    <rect width="200" height="200" rx="45" fill="url(#bgGradient)"/>
+    
+    <!-- Outer glowing ring -->
+    <circle cx="100" cy="100" r="60" stroke="url(#ringGradient)" stroke-width="8" opacity="0.5" filter="url(#glow)"/>
+    
+    <!-- 3D Compass / Paper Plane Arrow -->
+    <g filter="url(#dropShadow)">
+        <!-- Right Wing (Darker) -->
+        <path d="M100 35 L150 150 L100 120 Z" fill="#E2E8F0"/>
+        <!-- Left Wing (Lighter) -->
+        <path d="M100 35 L100 120 L50 150 Z" fill="#FFFFFF"/>
+        <!-- Center Accent -->
+        <circle cx="100" cy="120" r="10" fill="#3B82F6"/>
+    </g>
+
+    <defs>
+        <!-- Vibrant background gradient -->
+        <linearGradient id="bgGradient" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#00C6FF"/>
+            <stop offset="1" stop-color="#0072FF"/>
+        </linearGradient>
+        
+        <!-- Glowing ring gradient -->
+        <linearGradient id="ringGradient" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FFFFFF" stop-opacity="0.8"/>
+            <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+        </linearGradient>
+        
+        <!-- Drop shadow for the arrow -->
+        <filter id="dropShadow" x="30" y="25" width="140" height="155" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.25"/>
+        </filter>
+        
+        <!-- Glow effect for the ring -->
+        <filter id="glow" x="20" y="20" width="160" height="160" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur"/>
+        </filter>
+    </defs>
+</svg>
